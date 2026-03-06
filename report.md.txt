@@ -1,0 +1,23 @@
+# Trader Behavior Insights
+
+## Methodology
+
+The analysis combines Bitcoin Fear & Greed sentiment data with Hyperliquid trader activity data. After cleaning and preprocessing the datasets, timestamps were aligned by date and merged.
+
+Key metrics such as daily PnL, trade frequency, and win rates were calculated. Visualization techniques were used to compare trader performance across different market sentiment conditions.
+
+## Insights
+
+1. Greed sentiment periods tend to produce higher average trader profitability.
+
+2. Fear sentiment periods show increased trading activity as traders actively manage volatility.
+
+3. Larger trade sizes lead to higher profit and loss volatility.
+
+## Strategy Recommendations
+
+Strategy 1
+During Greed sentiment periods, traders can apply momentum-based strategies with moderate leverage.
+
+Strategy 2
+During Fear sentiment periods, traders should reduce leverage and focus on risk management.
